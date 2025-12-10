@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @TengisCh
-- 👀 I’m interested in Web development
-- 🌱 I’m currently learning .NET, Vue.js & Azure
+- 👋 Hi, I’m Tengis
+- 👀 I’m interested in SRE
+- 🌱 I’m currently learning K8s, AWS and AI
 
 
 <!---
